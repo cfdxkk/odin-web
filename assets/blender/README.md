@@ -4,7 +4,7 @@
 
 [Editable Blender file](odin_interiors_v0.28.0.blend) · [Camera guide and rendered plates](review-v0.28.0/README.md)
 
-This standalone study adds five scenes to the [0.11.43 hull](odin_articulated_v0.11.43.blend). Open scene 02 at frame 71 and change the Open input on Privacy dome to inspect the individual leaves. The web models stay unchanged.
+This standalone study adds five scenes to the [0.11.43 hull](odin_articulated_v0.11.43.blend). Open scene 02 at frame 71 and change the Open input on Privacy dome to inspect the individual leaves. Scene 01 at frames 533 and 534 shows the two independent keys on the existing command arc. The web models stay unchanged.
 
 ## Earlier exterior work
 
