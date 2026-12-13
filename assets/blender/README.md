@@ -1,6 +1,14 @@
 # Editable Odin asset
 
-`odin_articulated_v0.11.16.blend` is the current editable exterior model. The original `odin.blend` and earlier versioned copies remain unchanged. It contains geometry, PBR textures and named static joints, with no animation actions.
+## Interior study 0.28.0
+
+[Editable Blender file](odin_interiors_v0.28.0.blend) · [Camera guide and rendered plates](review-v0.28.0/README.md)
+
+This standalone study adds five scenes to the [0.11.43 hull](odin_articulated_v0.11.43.blend). Open scene 02 at frame 71 and change the Open input on Privacy dome to inspect the individual leaves. Scene 01 at frames 533 and 534 shows the two independent keys on the existing command arc. The web models stay unchanged.
+
+## Earlier exterior work
+
+`odin_articulated_v0.11.16.blend` is an earlier editable exterior model. The original `odin.blend` and earlier versioned copies remain unchanged. It contains geometry, PBR textures and named static joints, with no animation actions.
 
 Version 0.11.16 translates only the seven bow armor joints by the exact rigid receiver relocation established in v0.11.12: 3.45 model units forward and 0.55 upward. Their unchanged flank-derived meshes, hinge axes and front-cap travel now share the receiver's contact datum. The stern, original gun rotations, turret housing and hull are untouched. The joint metadata for hinge edges and closed seams is translated with the joints.
 
